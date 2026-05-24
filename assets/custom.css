@@ -1,0 +1,76 @@
+/* Dash 分布拟合工具 — 自定义样式 */
+
+.app-container {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.sidebar-col {
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+}
+
+.main-col {
+    max-height: calc(100vh - 60px);
+    overflow-y: auto;
+}
+
+.sidebar .card {
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar .card-header {
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+.sidebar .card-body {
+    padding: 0.75rem;
+}
+
+.sidebar .form-label {
+    margin-bottom: 0.15rem;
+}
+
+/* Upload 区域 */
+#upload-data {
+    cursor: pointer;
+}
+
+#upload-data:hover {
+    opacity: 0.85;
+}
+
+/* 小按钮间距 */
+.sidebar .btn-sm {
+    font-size: 0.8rem;
+}
+
+/* 图表容器 */
+#main-graph {
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background: white;
+}
+
+/* 统计表格 */
+#stats-table-container {
+    margin-top: 1rem;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.navbar .nav-link {
+    padding: 8px 16px !important;
+    margin: 0 4px;
+    border-radius: 4px;
+}
+.navbar .nav-link:hover {
+    background-color: rgba(255,255,255,0.15);
+}
